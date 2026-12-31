@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #121513;
+  --color-graphite: #1b201d;
+  --color-line: #313a34;
+  --color-paper: #eef0e9;
+  --color-mute: #a1aba4;
+  --color-lime: #b9f24a;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+  --font-display: var(--font-display-face), var(--font-geist-sans), sans-serif;
+}
+
+@layer base {
+  html { scroll-behavior: smooth; color-scheme: dark; }
+  body { background: var(--color-ink); color: var(--color-paper); }
+  h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.025em; text-wrap: balance; }
+  section[id] { scroll-margin-top: 5rem; }
+  :focus-visible { outline: 2px solid var(--color-lime); outline-offset: 3px; }
+}
+
+@layer components {
+  .shell { width: min(100% - 2.5rem, 74rem); margin-inline: auto; }
+  .btn { display: inline-flex; min-height: 3rem; align-items: center; justify-content: center; gap: .5rem; border: 1px solid var(--color-line); padding: .7rem 1.4rem; font-weight: 600; border-radius: .35rem; transition: background-color .2s, border-color .2s, transform .2s; }
+  .btn:hover { border-color: var(--color-paper); transform: translateY(-2px); }
+  .btn-primary { background: var(--color-lime); border-color: var(--color-lime); color: var(--color-ink); }
+  .btn-primary:hover { background: #cbff66; border-color: #cbff66; }
+  .link { text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--color-line); transition: text-decoration-color .2s; }
+  .link:hover { text-decoration-color: var(--color-lime); }
+}
+
+.rise { animation: rise .8s cubic-bezier(.2,.7,.2,1) both; }
+@keyframes rise { from { opacity: 0; transform: translateY(1.25rem); } }
+/* Scroll reveal is CSS-only, so content stays visible where unsupported. */
+@supports (animation-timeline: view()) {
+  .reveal { animation: rise linear both; animation-timeline: view(); animation-range: entry 0% entry 35%; }
+}
+.wire { stroke-dasharray: 4 8; animation: flow 2.4s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -24; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
