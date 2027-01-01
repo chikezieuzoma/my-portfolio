@@ -1,4 +1,4 @@
-# Jeremiah Uzoma portfolio
+# Chikezie Jeremiah Uzoma portfolio
 
 Next.js (App Router), TypeScript, Tailwind CSS, Motion and Lucide icons.
 

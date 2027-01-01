@@ -1,6 +1,6 @@
 // Edit personal details, availability and contact information here.
 export const profile = {
-  displayName: "Jeremiah Uzoma",
+  displayName: " Chikezie Jeremiah Uzoma",
   fullName: "Chikezie Jeremiah Uzoma",
   title: "Full-Stack Developer | AI Application Developer",
   location: "Abuja, Nigeria",
@@ -18,9 +18,10 @@ export const profile = {
 };
 
 export const seo = {
-  title: "Jeremiah Uzoma | Full-Stack Developer & AI Application Developer",
+  title:
+    "Chikezie Jeremiah Uzoma | Full-Stack Developer & AI Application Developer",
   description:
-    "Jeremiah Uzoma is a Full-Stack Developer and AI Application Developer building scalable web applications, SaaS platforms, enterprise systems and AI-powered digital solutions using React, Next.js, Node.js and TypeScript.",
+    "Chikezie Jeremiah Uzoma is a Full-Stack Developer and AI Application Developer building scalable web applications, SaaS platforms, enterprise systems and AI-powered digital solutions using React, Next.js, Node.js and TypeScript.",
 };
 
 export const siteUrl =
